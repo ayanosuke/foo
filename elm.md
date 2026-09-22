@@ -7,9 +7,9 @@
 -　画像ファイルはzip化し、ダウンロードリンクを通知する
 
 # 巡回リスト、1カラム目に*があるスレッドを取得する
--,ccmc運転会 , https://app.slack.com/client/T037WL67S5C/C038CQF67GF
--,dccイベント情報,https://dcc-tty3620.slack.com/archives/C038TD217M0
-*,dccデコーダ-スロットル情報-,https://dcc-tty3620.slack.com/archives/C038CQJK8VD
+*,ccmc運転会 , https://app.slack.com/client/T037WL67S5C/C038CQF67GF
+*,dccイベント情報,https://dcc-tty3620.slack.com/archives/C038TD217M0
+-,dccデコーダ-スロットル情報-,https://dcc-tty3620.slack.com/archives/C038CQJK8VD
 -,youtube動画,https://dcc-tty3620.slack.com/archives/C038CQQ6F2T
 -,general,https://dcc-tty3620.slack.com/archives/C037NMY1GJK
 -,その他運転会 , https://dcc-tty3620.slack.com/archives/C038QG3JHEH
@@ -28,8 +28,8 @@
 - 返信があるものは、返信の書き込みも抽出する。
 - 投稿者と年月日日時の前の行に \ をいれて改行する。
   改行は \n の文字列で表現せず、実際の改行として出力してください。= で始まる行の直前に、Typstソース上の実際の改行を入れてください。
-- "投稿者 年月日日時"の先頭には、半角イコール＋半角スペース を入れる。
-- "投稿者 年月日日時"の後ろには \ をつける。実際の改行を入れる。
+- "年月日日時 投稿者"の先頭には、半角イコール＋半角スペース を入れる。
+- "年月日日時 投稿者"の後ろには \ をつける。実際の改行を入れる。
 - 画像は以下のtypで記述する。aaaに画像ファイル、bbbに抽出したファイル名
 　画像ファイル名に "/image/"を追記する。
 　#figure()の一文は、upload者の文書の後ろに記入する。
