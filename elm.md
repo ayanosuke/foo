@@ -1,13 +1,11 @@
 # エルム DCC 交流会 slack ログルール
 - 2026年7月1日より以前のログは削除する。
-- githubにあるログより新しいログが見つかったら追記し pushする。
-- していされたURLの掲示板をそのままtypstのtypデータ作成と、画像データのファイルを作って、https://github.com/ayanosuke/foo に pushする。
+- していされたURLの掲示板をそのままtypstのtypデータ作成と、画像データのファイルを作成する
 ファイル名は、巡回リストの2カラム目の文字をファイル名とする。
-- 画像ファイルは githubにpushできないのであれば、zipで固める
 
 # 巡回リスト、1カラム目に*があるスレッドを取得する
 -,ccmc運転会 , https://app.slack.com/client/T037WL67S5C/C038CQF67GF
-*,dccイベント情報,https://dcc-tty3620.slack.com/archives/C038TD217M0
+-,dccイベント情報,https://dcc-tty3620.slack.com/archives/C038TD217M0
 -,dccデコーダ-スロットル情報-,https://dcc-tty3620.slack.com/archives/C038CQJK8VD
 -,youtube動画,https://dcc-tty3620.slack.com/archives/C038CQQ6F2T
 -,general,https://dcc-tty3620.slack.com/archives/C037NMY1GJK
@@ -16,7 +14,7 @@
 -,ホビーセンターkato運転会,https://dcc-tty3620.slack.com/archives/C03961F38BT
 -,モジュール規格,https://dcc-tty3620.slack.com/archives/C03DJ43371B
 -,レイアウト工作,https://dcc-tty3620.slack.com/archives/C03961HLAF3
--,雑談掲示板,https://dcc-tty3620.slack.com/archives/C0380F8BA4D
+*,雑談掲示板,https://dcc-tty3620.slack.com/archives/C0380F8BA4D
 -,車両工作,https://dcc-tty3620.slack.com/archives/C038QG8G4QM
 -,渋谷の運転会,https://dcc-tty3620.slack.com/archives/C037WN3L4QN
 -,東神奈川の運転会,https://dcc-tty3620.slack.com/archives/C038TCHMZQB
