@@ -6,8 +6,8 @@
 - 画像ファイルは githubにpushできないのであれば、zipで固める
 
 # 巡回リスト、1カラム目に*があるスレッドを取得する
-*,ccmc運転会 , https://app.slack.com/client/T037WL67S5C/C038CQF67GF
--,dccイベント情報,https://dcc-tty3620.slack.com/archives/C038TD217M0
+-,ccmc運転会 , https://app.slack.com/client/T037WL67S5C/C038CQF67GF
+*,dccイベント情報,https://dcc-tty3620.slack.com/archives/C038TD217M0
 -,dccデコーダ-スロットル情報-,https://dcc-tty3620.slack.com/archives/C038CQJK8VD
 -,youtube動画,https://dcc-tty3620.slack.com/archives/C038CQQ6F2T
 -,general,https://dcc-tty3620.slack.com/archives/C037NMY1GJK
