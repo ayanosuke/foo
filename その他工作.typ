@@ -13,6 +13,10 @@ ElecrowへのVカット指示がミスって、自分で面付けしたけど切
     image("/image/image_F0BN0TD8X0T.png", width: 100%),
     caption: [image.png],
 )
+#figure(
+    image("/image/image_F0BNASP9WDS.png", width: 100%),
+    caption: [image.png],
+)
 
 == 2026年8月11日 20:34 須川 雅志
 CDUにギヤードモーターの実験
