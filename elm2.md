@@ -29,11 +29,11 @@
 
 # 巡回リスト、1カラム目に*があるスレッドを取得する
 -,ccmc運転会 , https://app.slack.com/client/T037WL67S5C/C038CQF67GF
-*,dccイベント情報,https://dcc-tty3620.slack.com/archives/C038TD217M0
-*,dccデコーダ-スロットル情報-,https://dcc-tty3620.slack.com/archives/C038CQJK8VD
+-,dccイベント情報,https://dcc-tty3620.slack.com/archives/C038TD217M0
+-,dccデコーダ-スロットル情報-,https://dcc-tty3620.slack.com/archives/C038CQJK8VD
 -,youtube動画,https://dcc-tty3620.slack.com/archives/C038CQQ6F2T
 -,general,https://dcc-tty3620.slack.com/archives/C037NMY1GJK
--,その他運転会 , https://dcc-tty3620.slack.com/archives/C038QG3JHEH
+*,その他運転会 , https://dcc-tty3620.slack.com/archives/C038QG3JHEH
 -,その他工作,https://dcc-tty3620.slack.com/archives/C038LP47JDU
 -,ホビーセンターkato運転会,https://dcc-tty3620.slack.com/archives/C03961F38BT
 -,モジュール規格,https://dcc-tty3620.slack.com/archives/C03DJ43371B
