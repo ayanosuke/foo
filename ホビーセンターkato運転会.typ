@@ -225,16 +225,16 @@ hoの単機を、机に収まる長さで往復させる程度と思います。
 
 写真をいくつか貼ります。
 #figure(
-    image("/image/IMG_3739", width: 100%),
-    caption: [IMG_3739],
+    image("/image/IMG_3739.jpg", width: 100%),
+    caption: [IMG_3739.jpg],
 )
 #figure(
-    image("/image/IMG_3741", width: 100%),
-    caption: [IMG_3741],
+    image("/image/IMG_3741.jpg", width: 100%),
+    caption: [IMG_3741.jpg],
 )
 #figure(
-    image("/image/IMG_3743", width: 100%),
-    caption: [IMG_3743],
+    image("/image/IMG_3743.jpg", width: 100%),
+    caption: [IMG_3743.jpg],
 )
 
 == 2026年10月11日 20:10 大宮諒
@@ -273,8 +273,8 @@ hoの単機を、机に収まる長さで往復させる程度と思います。
 エルムだけにエルムで。
 自分の車両だけです。
 #figure(
-    image("/image/IMG_3344", width: 100%),
-    caption: [IMG_3344],
+    image("/image/IMG_3344.jpg", width: 100%),
+    caption: [IMG_3344.jpg],
 )
 
 == 2026年10月11日 21:59 竹内 和久
