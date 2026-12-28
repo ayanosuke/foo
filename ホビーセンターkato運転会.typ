@@ -182,8 +182,8 @@ hoの単機を、机に収まる長さで往復させる程度と思います。
 == 2026年10月11日 07:19 ヤナギ
 解説コーナーは、こんな感じです。
 #figure(
-    image("/image/IMG_8481.heif", width: 100%),
-    caption: [IMG_8481.heif],
+    image("/image/IMG_8481.jpg", width: 100%),
+    caption: [IMG_8481.jpg],
 )
 
 == 2026年10月11日 07:45 けんたろう
