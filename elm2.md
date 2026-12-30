@@ -31,16 +31,16 @@
 -,dccイベント情報,https://dcc-tty3620.slack.com/archives/C038TD217M0
 -,dccデコーダ-スロットル情報-,https://dcc-tty3620.slack.com/archives/C038CQJK8VD
 -,youtube動画,https://dcc-tty3620.slack.com/archives/C038CQQ6F2T
--,general,https://dcc-tty3620.slack.com/archives/C037NMY1GJK
+*,general,https://dcc-tty3620.slack.com/archives/C037NMY1GJK
 -,その他運転会 , https://dcc-tty3620.slack.com/archives/C038QG3JHEH
 -,その他工作,https://dcc-tty3620.slack.com/archives/C038LP47JDU
 -,ホビーセンターkato運転会,https://dcc-tty3620.slack.com/archives/C03961F38BT
 -,モジュール規格,https://dcc-tty3620.slack.com/archives/C03DJ43371B
 -,レイアウト工作,https://dcc-tty3620.slack.com/archives/C03961HLAF3
-*,雑談掲示板,https://dcc-tty3620.slack.com/archives/C0380F8BA4D
-*,車両工作,https://dcc-tty3620.slack.com/archives/C038QG8G4QM
-*,渋谷の運転会,https://dcc-tty3620.slack.com/archives/C037WN3L4QN
-*,東神奈川の運転会,https://dcc-tty3620.slack.com/archives/C038TCHMZQB
+-,雑談掲示板,https://dcc-tty3620.slack.com/archives/C0380F8BA4D
+-,車両工作,https://dcc-tty3620.slack.com/archives/C038QG8G4QM
+-,渋谷の運転会,https://dcc-tty3620.slack.com/archives/C037WN3L4QN
+-,東神奈川の運転会,https://dcc-tty3620.slack.com/archives/C038TCHMZQB
 
 ## 注意
 
